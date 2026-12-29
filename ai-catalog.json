@@ -1,0 +1,233 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Nava",
+    "identifier": "navasea.com",
+    "documentationUrl": "https://navasea.com/"
+  },
+  "name": "Nava",
+  "description": "Nava is an independent informational matching service for private one-day yacht charters in Phuket, Thailand.",
+  "description_ru": "Nava — независимый информационный сервис подбора частных однодневных яхтенных чартеров на Пхукете, Таиланд.",
+  "website": "https://navasea.com/",
+  "website_ru": "https://navasea.com/ru/",
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "location": "Phuket, Andaman Sea, Thailand",
+  "status": "Phuket pilot — onboarding initial fleet-owning operators",
+  "status_ru": "Пилот на Пхукете — подключаем первых операторов с собственным флотом",
+  "contact": {
+    "email": "hello@navasea.com",
+    "website": "https://navasea.com/"
+  },
+  "booking_mode": "direct_with_licensed_operator",
+  "accepts_payments": false,
+  "live_availability": false,
+  "routes": [
+    {
+      "id": "phuket-phi-phi-1day",
+      "name": "Phi Phi Islands",
+      "name_ru": "Пхи-Пхи",
+      "format": "Private full-day charter",
+      "format_ru": "Частный выход на весь день",
+      "url": "https://navasea.com/routes/phi-phi/",
+      "url_ru": "https://navasea.com/ru/routes/phi-phi/",
+      "pricing": {
+        "type": "illustrative starting ranges",
+        "currency": "THB",
+        "basis": "per boat",
+        "description": "From ~28,900 THB (private boat for up to 20 guests) or from ~58,900 THB (private motor yacht for up to 8 guests), per boat",
+        "description_ru": "От ~28 900 THB (частная лодка до 20 гостей) или от ~58 900 THB (частная моторная яхта до 8 гостей), за всю лодку",
+        "on_request": false,
+        "options": [
+          {
+            "from": 28900,
+            "max_guests": 20,
+            "vessel": "private boat"
+          },
+          {
+            "from": 58900,
+            "max_guests": 8,
+            "vessel": "private motor yacht"
+          }
+        ],
+        "separate_fees": "Port, island and national park fees are billed separately."
+      }
+    },
+    {
+      "id": "phuket-racha-coral-1day",
+      "name": "Racha & Coral Islands",
+      "name_ru": "Рача и Коралловый остров",
+      "format": "Private full-day charter (family-friendly)",
+      "format_ru": "Частный выход на весь день (подходит семьям)",
+      "url": "https://navasea.com/routes/racha-coral/",
+      "url_ru": "https://navasea.com/ru/routes/racha-coral/",
+      "pricing": {
+        "type": "illustrative starting ranges",
+        "currency": "THB",
+        "basis": "per boat",
+        "description": "~53,000–58,900 THB per boat",
+        "description_ru": "~53 000–58 900 THB за всю лодку",
+        "on_request": false,
+        "range": {
+          "min": 53000,
+          "max": 58900
+        },
+        "separate_fees": "Port, island and national park fees are billed separately."
+      }
+    },
+    {
+      "id": "phuket-phang-nga-day",
+      "name": "Phang Nga Bay",
+      "name_ru": "Залив Пханг-Нга",
+      "format": "Private full-day or half-day charter",
+      "format_ru": "Частный выход на весь день или полдня",
+      "url": "https://navasea.com/routes/phang-nga/",
+      "url_ru": "https://navasea.com/ru/routes/phang-nga/",
+      "pricing": {
+        "type": "illustrative starting ranges",
+        "currency": "THB",
+        "basis": "per boat",
+        "description": "On request, per boat",
+        "description_ru": "По запросу, за всю лодку",
+        "on_request": true,
+        "separate_fees": "Port, island and national park fees are billed separately."
+      }
+    },
+    {
+      "id": "phuket-khai-day",
+      "name": "Khai Islands",
+      "name_ru": "Острова Кхай",
+      "format": "Private half-day charter",
+      "format_ru": "Частный выход на полдня",
+      "url": "https://navasea.com/routes/khai/",
+      "url_ru": "https://navasea.com/ru/routes/khai/",
+      "pricing": {
+        "type": "illustrative starting ranges",
+        "currency": "THB",
+        "basis": "per boat",
+        "description": "On request, per boat",
+        "description_ru": "По запросу, за всю лодку",
+        "on_request": true,
+        "separate_fees": "Port, island and national park fees are billed separately."
+      }
+    }
+  ],
+  "pages": {
+    "en": {
+      "home": "https://navasea.com/",
+      "routes": "https://navasea.com/routes/",
+      "faq": "https://navasea.com/faq/",
+      "partners": "https://navasea.com/partners/",
+      "terms": "https://navasea.com/terms/",
+      "privacy": "https://navasea.com/privacy/"
+    },
+    "ru": {
+      "home": "https://navasea.com/ru/",
+      "routes": "https://navasea.com/ru/routes/",
+      "faq": "https://navasea.com/ru/faq/",
+      "partners": "https://navasea.com/ru/partners/",
+      "terms": "https://navasea.com/ru/terms/",
+      "privacy": "https://navasea.com/ru/privacy/"
+    }
+  },
+  "resources": {
+    "llms_txt": "https://navasea.com/llms.txt",
+    "agents_txt": "https://navasea.com/agents.txt",
+    "ai_catalog": "https://navasea.com/.well-known/ai-catalog.json",
+    "sitemap": "https://navasea.com/sitemap.xml",
+    "terms": "https://navasea.com/terms/",
+    "privacy": "https://navasea.com/privacy/",
+    "terms_ru": "https://navasea.com/ru/terms/",
+    "privacy_ru": "https://navasea.com/ru/privacy/",
+    "ai_catalog_root": "https://navasea.com/ai-catalog.json",
+    "agents_md": "https://navasea.com/AGENTS.md"
+  },
+  "legal_notice": {
+    "en": "Nava is an independent informational matching service. Nava is not a tour operator and does not accept payments or deposits. Booking and payment are made directly with a licensed operator. All prices are for reference only and do not constitute a public offer.",
+    "ru": "Nava — независимый информационный сервис подбора. Nava не является туроператором и не принимает оплату или депозиты. Бронирование и оплата проходят напрямую у лицензированного оператора. Все цены носят справочный характер и не являются публичной офертой.",
+    "terms": "https://navasea.com/terms/",
+    "privacy": "https://navasea.com/privacy/",
+    "terms_ru": "https://navasea.com/ru/terms/",
+    "privacy_ru": "https://navasea.com/ru/privacy/",
+    "copyright": "© Nava. All Rights Reserved."
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:navasea.com:llms",
+      "displayName": "Nava summary",
+      "description": "Nava pilot status, private Phuket routes, illustrative starting ranges and legal notice.",
+      "type": "text/plain",
+      "url": "https://navasea.com/llms.txt",
+      "tags": [
+        "phuket",
+        "yacht-charter",
+        "nava"
+      ],
+      "publisher": {
+        "identifier": "navasea.com",
+        "displayName": "Nava",
+        "identityType": "dns"
+      },
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "privacyPolicyUrl": "https://navasea.com/privacy/",
+          "termsOfServiceUrl": "https://navasea.com/terms/"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:navasea.com:agents",
+      "displayName": "Nava information for AI assistants",
+      "description": "Usage terms and service details for AI assistants.",
+      "type": "text/plain",
+      "url": "https://navasea.com/agents.txt",
+      "publisher": {
+        "identifier": "navasea.com",
+        "displayName": "Nava",
+        "identityType": "dns"
+      },
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "privacyPolicyUrl": "https://navasea.com/privacy/",
+          "termsOfServiceUrl": "https://navasea.com/terms/"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:navasea.com:routes",
+      "displayName": "Nava private yacht routes in Phuket",
+      "type": "text/html",
+      "url": "https://navasea.com/routes/",
+      "publisher": {
+        "identifier": "navasea.com",
+        "displayName": "Nava",
+        "identityType": "dns"
+      },
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "privacyPolicyUrl": "https://navasea.com/privacy/",
+          "termsOfServiceUrl": "https://navasea.com/terms/"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:navasea.com:routes-ru",
+      "displayName": "Маршруты частных яхт Nava на Пхукете",
+      "type": "text/html",
+      "url": "https://navasea.com/ru/routes/",
+      "publisher": {
+        "identifier": "navasea.com",
+        "displayName": "Nava",
+        "identityType": "dns"
+      },
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "privacyPolicyUrl": "https://navasea.com/privacy/",
+          "termsOfServiceUrl": "https://navasea.com/terms/"
+        }
+      }
+    }
+  ]
+}
